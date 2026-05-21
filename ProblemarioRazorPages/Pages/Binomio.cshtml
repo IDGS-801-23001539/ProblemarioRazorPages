@@ -1,0 +1,28 @@
+﻿@page
+@model ProblemarioRazorPages.Pages.BinomioModel
+
+<h1>Binomio de Newton</h1>
+
+<hr />
+
+<form method="post">
+
+    <p>a: <input type="number" asp-for="a" step="0.1" /></p>
+    <p>b: <input type="number" asp-for="b" step="0.1" /></p>
+    <p>x: <input type="number" asp-for="x" step="0.1" /></p>
+    <p>y: <input type="number" asp-for="y" step="0.1" /></p>
+    <p>n: <input type="number" asp-for="n" /></p>
+
+    <button type="submit">Calcular</button>
+
+</form>
+
+<hr />
+
+<h3>Fórmula desarrollada:</h3>
+<p>@Model.formula</p>
+
+<hr />
+
+<h3>Resultado:</h3>
+<p><strong>@Model.resultado</strong></p>

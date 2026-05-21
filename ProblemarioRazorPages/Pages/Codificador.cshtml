@@ -1,0 +1,33 @@
+﻿@page
+@model ProblemarioRazorPages.Pages.CodificadorModel
+@{
+}
+<h1>Codificador de Texto</h1>
+
+<hr />
+<form method="post">
+        
+    <p>
+        <label>Mensaje:</label><br />
+        <textarea asp-for="mensaje"></textarea>
+    </p>
+
+    <p>
+        <label>Desplazamiento (n):</label><br />
+        <input type="number" asp-for="n" />
+    </p>
+
+    <button type="submit" asp-page-handler="Cifrar">
+        Cifrar
+    </button>
+
+    <button type="submit" asp-page-handler="Descifrar">
+        Descifrar
+    </button>
+
+</form>
+
+<hr />
+
+<h3>Resultado:</h3>
+<p><strong>@Model.resultado</strong></p>

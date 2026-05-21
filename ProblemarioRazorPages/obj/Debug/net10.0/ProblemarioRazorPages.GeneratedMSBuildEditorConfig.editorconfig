@@ -1,0 +1,67 @@
+is_global = true
+build_property.TargetFramework = net10.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ProblemarioRazorPages
+build_property.RootNamespace = ProblemarioRazorPages
+build_property.ProjectDir = C:\UTL\IDGS901\DesarrolloWebIntegral\Parcial1\ProblemarioRazorPages\ProblemarioRazorPages\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\UTL\IDGS901\DesarrolloWebIntegral\Parcial1\ProblemarioRazorPages\ProblemarioRazorPages
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 10.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/Binomio.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQmlub21pby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/Codificador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29kaWZpY2Fkb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/IMC.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSU1DLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/Problema4.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvYmxlbWE0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/UTL/IDGS901/DesarrolloWebIntegral/Parcial1/ProblemarioRazorPages/ProblemarioRazorPages/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-kej4z1qexq

@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|c:\\utl\\idgs901\\desarrollowebintegral\\parcial1\\problemariorazorpages\\problemariorazorpages\\pages\\problema4.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|solutionrelative:problemariorazorpages\\pages\\problema4.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|c:\\utl\\idgs901\\desarrollowebintegral\\parcial1\\problemariorazorpages\\problemariorazorpages\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|solutionrelative:problemariorazorpages\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|c:\\utl\\idgs901\\desarrollowebintegral\\parcial1\\problemariorazorpages\\problemariorazorpages\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|solutionrelative:problemariorazorpages\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|c:\\utl\\idgs901\\desarrollowebintegral\\parcial1\\problemariorazorpages\\problemariorazorpages\\pages\\binomio.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|solutionrelative:problemariorazorpages\\pages\\binomio.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|c:\\utl\\idgs901\\desarrollowebintegral\\parcial1\\problemariorazorpages\\problemariorazorpages\\pages\\problema4.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|solutionrelative:problemariorazorpages\\pages\\problema4.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|c:\\utl\\idgs901\\desarrollowebintegral\\parcial1\\problemariorazorpages\\problemariorazorpages\\pages\\binomio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5629AFD6-D873-48B1-85D0-B429B675D6CD}|ProblemarioRazorPages\\ProblemarioRazorPages.csproj|solutionrelative:problemariorazorpages\\pages\\binomio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Problema4.cshtml.cs",
+              "DocumentMoniker": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Problema4.cshtml.cs",
+              "RelativeDocumentMoniker": "ProblemarioRazorPages\\Pages\\Problema4.cshtml.cs",
+              "ToolTip": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Problema4.cshtml.cs",
+              "RelativeToolTip": "ProblemarioRazorPages\\Pages\\Problema4.cshtml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAYwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T06:02:54.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problema4.cshtml",
+              "DocumentMoniker": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Problema4.cshtml",
+              "RelativeDocumentMoniker": "ProblemarioRazorPages\\Pages\\Problema4.cshtml",
+              "ToolTip": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Problema4.cshtml",
+              "RelativeToolTip": "ProblemarioRazorPages\\Pages\\Problema4.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T06:02:41.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Binomio.cshtml.cs",
+              "DocumentMoniker": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Binomio.cshtml.cs",
+              "RelativeDocumentMoniker": "ProblemarioRazorPages\\Pages\\Binomio.cshtml.cs",
+              "ToolTip": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Binomio.cshtml.cs",
+              "RelativeToolTip": "ProblemarioRazorPages\\Pages\\Binomio.cshtml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAiwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T05:54:39.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Binomio.cshtml",
+              "DocumentMoniker": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Binomio.cshtml",
+              "RelativeDocumentMoniker": "ProblemarioRazorPages\\Pages\\Binomio.cshtml",
+              "ToolTip": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Binomio.cshtml",
+              "RelativeToolTip": "ProblemarioRazorPages\\Pages\\Binomio.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T05:54:29.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProblemarioRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProblemarioRazorPages\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T04:28:11.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProblemarioRazorPages\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\UTL\\IDGS901\\DesarrolloWebIntegral\\Parcial1\\ProblemarioRazorPages\\ProblemarioRazorPages\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ProblemarioRazorPages\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T04:27:39.136Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

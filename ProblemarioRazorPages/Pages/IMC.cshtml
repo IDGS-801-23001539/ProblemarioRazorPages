@@ -1,0 +1,32 @@
+﻿@page
+@model ProblemarioRazorPages.Pages.IMCModel
+@{
+}
+
+<h1>Índice de Masa Corporal</h1>
+
+<hr />
+
+<form method="post">
+
+    <p>
+        <label>Peso (kg):</label><br />
+        <input type="number" asp-for="peso" step="0.1" />
+    </p>
+
+    <p>
+        <label>Altura (m):</label><br />
+        <input type="number" asp-for="altura" step="0.01" placeholder="Ejemplo: 1.70" />
+    </p>
+
+    <button type="submit">Calcular IMC</button>
+
+</form>
+
+<hr />
+
+<div>
+    <h3>Resultado</h3>
+    <p><strong>IMC:</strong> @Model.IMC</p>
+    <p><strong>Clasificación:</strong> @Model.resultado</p>
+</div>

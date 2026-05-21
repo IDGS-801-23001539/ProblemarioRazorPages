@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ProblemarioRazorPages/1.0.0": {
+        "runtime": {
+          "ProblemarioRazorPages.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProblemarioRazorPages/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

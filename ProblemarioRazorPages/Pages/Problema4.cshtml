@@ -1,0 +1,27 @@
+﻿@page
+@model ProblemarioRazorPages.Pages.Programa4Model
+
+<h1>Programa 4</h1>
+
+<form method="post">
+    <button type="submit">Generar Arreglo</button>
+</form>
+
+<hr />
+
+
+
+<h3>Arreglo Ordenado</h3>
+<p>
+@foreach (var n in Model.ordenados)
+{
+    @n <span> </span>
+}
+</p>
+
+<hr />
+
+<p><strong>Suma:</strong> @Model.suma</p>
+<p><strong>Promedio:</strong> @Model.promedio</p>
+<p><strong>Moda:</strong> @Model.moda</p>
+<p><strong>Mediana:</strong> @Model.mediana</p>
